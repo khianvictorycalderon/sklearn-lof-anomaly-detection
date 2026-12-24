@@ -13,7 +13,7 @@ DATASET_PATH = "dataset/creditcard.csv"
 MODEL_SAVE_PATH = "models/bank_transaction_lof_model.pkl"
 
 N_NEIGHBORS = 20
-CONTAMINATION = 0.001
+CONTAMINATION = 0.05
 
 
 # Loading dataset
